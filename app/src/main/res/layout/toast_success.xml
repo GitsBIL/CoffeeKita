@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Layout custom untuk Toast sukses -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal"
+    android:padding="12dp"
+    android:background="@drawable/bg_toast_success"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:gravity="center_vertical">
+
+    <!-- Icon sukses -->
+    <ImageView
+        android:id="@+id/ivIcon"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:src="@drawable/ic_success"
+        android:tint="@android:color/white"/>
+
+    <!-- Jarak -->
+    <Space
+        android:layout_width="8dp"
+        android:layout_height="0dp"/>
+
+    <!-- Teks toast -->
+    <TextView
+        android:id="@+id/tvToastText"
+        android:text="Success"
+        android:textColor="@android:color/white"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+</LinearLayout>
